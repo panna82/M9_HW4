@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/new">
+        <file>Images/Beauty_girl.jpg</file>
+        <file>Images/Smart_girl.jpg</file>
+    </qresource>
+</RCC>
