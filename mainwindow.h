@@ -16,11 +16,12 @@ public:
     ~MainWindow();
 
 private slots:
-    void on_radioButton_clicked();
 
-    void on_radioButton_2_clicked();
+    void on_rb_beauty_clicked();
 
-    void on_pushButton_clicked();
+    void on_rb_smart_clicked();
+
+    void on_bt_switch_clicked();
 
 private:
     Ui::MainWindow *ui;

@@ -38,7 +38,7 @@
     <property name="title">
      <string>Девушки бывают:</string>
     </property>
-    <widget class="QRadioButton" name="radioButton">
+    <widget class="QRadioButton" name="rb_beauty">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -51,7 +51,7 @@
       <string>Красивые</string>
      </property>
     </widget>
-    <widget class="QRadioButton" name="radioButton_2">
+    <widget class="QRadioButton" name="rb_smart">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -65,7 +65,7 @@
      </property>
     </widget>
    </widget>
-   <widget class="QComboBox" name="comboBox">
+   <widget class="QComboBox" name="cb_girls">
     <property name="geometry">
      <rect>
       <x>40</x>
@@ -75,7 +75,7 @@
      </rect>
     </property>
    </widget>
-   <widget class="QLabel" name="label">
+   <widget class="QLabel" name="lb_advantages">
     <property name="geometry">
      <rect>
       <x>40</x>
@@ -88,7 +88,7 @@
      <string>Их преимущества в зависимости от типа</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="pushButton">
+   <widget class="QPushButton" name="bt_switch">
     <property name="geometry">
      <rect>
       <x>360</x>
@@ -104,7 +104,7 @@
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QPushButton" name="pushButton_2">
+   <widget class="QPushButton" name="bt_image">
     <property name="geometry">
      <rect>
       <x>310</x>
@@ -126,7 +126,7 @@
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QProgressBar" name="progressBar">
+   <widget class="QProgressBar" name="pb_losttime">
     <property name="geometry">
      <rect>
       <x>40</x>
